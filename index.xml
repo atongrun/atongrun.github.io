@@ -1,4 +1,28 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>atong.run</title><link>https://atong.run/</link><description>Recent content on atong.run</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Sun, 22 Nov 2026 09:37:07 +0000</lastBuildDate><atom:link href="https://atong.run/index.xml" rel="self" type="application/rss+xml"/><item><title>UU 远程要出会员了，我折腾了个开源平替，没想到真挺好用</title><link>https://atong.run/posts/rustdesk-relay/</link><pubDate>Sun, 22 Nov 2026 09:37:07 +0000</pubDate><guid>https://atong.run/posts/rustdesk-relay/</guid><description>&lt;h2 id="01uu-远程要出会员了免费版还够用吗">01｜UU 远程要出会员了，免费版还够用吗？&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>atong.run</title><link>https://atong.run/</link><description>Recent content on atong.run</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Sun, 06 Dec 2026 07:20:44 +0000</lastBuildDate><atom:link href="https://atong.run/index.xml" rel="self" type="application/rss+xml"/><item><title>无敌小喜鹊 Magpie，我给自己搭了个「AI 中转站」</title><link>https://atong.run/posts/magpie-ai-gateway/</link><pubDate>Sun, 06 Dec 2026 07:20:44 +0000</pubDate><guid>https://atong.run/posts/magpie-ai-gateway/</guid><description>&lt;h2 id="01我算是被-ai-钓上了">01｜我算是被 AI 钓上了&lt;/h2>
+&lt;p>我真是一个重度 AI 用户了。&lt;/p>
+&lt;p>之前 GPT 5.x、WorkBuddy Pro、Grok Bot，各种订阅基本都折腾过。那段时间，我的脑子里几乎全是 AI：自己的网站、AI 工作流、Agent 配置、记忆系统、小程序……&lt;/p>
+&lt;p>就像迷上了钓鱼一样，直接上瘾就停不下来了～&lt;/p>
+&lt;p>我自认是个不太舍得花钱的人，但在 AI 这件事上，钱是真的没少花。各种订阅、Token，算下来都挺肉疼。&lt;/p>
+&lt;h2 id="02烧了这么多-token就换来-17-个用户">02｜烧了这么多 token，就换来 17 个用户&lt;/h2>
+&lt;p>但是，但是，花钱不一定有用，比如啊，我 vibe一个摩托车保养改装的小程序： &lt;strong>摩托有数&lt;/strong> ，花了我老多TOKEN，但是从上线到现在只有17个用户 ，根本没人用，真的哭了😭&lt;/p>
+&lt;p>&lt;img src="https://img.atong.run/2026/11/8195bf1c7ee2175fa81352e5c231f737.png" alt="image.png">&lt;/p>
+&lt;h2 id="03gpt-退了deepseek平替">03｜GPT 退了，DeepSeek平替&lt;/h2>
+&lt;p>痛定思痛，花了好多钱，出了好多力气，用着最好的模型（之前开5x 用Astra蹬）没出什么成绩，在这个万事讲究KPI的年代，那就得财源广进了&lt;/p>
+&lt;p>我狠心退订了GPT的订阅，只白嫖免费模型和使用各种渠道的deepseek v4.1 flash模型&lt;/p>
+&lt;p>没办法，谁叫梁圣的模型便宜好用呢，并且在每天晚上以及周末都是峰谷价，正好我下班晚，直接在deepseek 官网充200块钱，再开个opencode go的10刀套餐&lt;/p>
+&lt;p>加上workbuddy zocde的各种活动TOKEN，终于实现了deepseek的token自由&lt;/p>
+&lt;h2 id="04token-够了配置乱成一锅粥">04｜token 够了，配置乱成一锅粥&lt;/h2>
+&lt;p>这里就出现了一个新问题，我有3台电脑，一台vps，每个电脑上都有好几个agent 工具需要接入各种模型，这就很烦，很乱&lt;/p>
+&lt;p>并且每个agent工具都可能要接入好几个不用的provider，下边的deepseek还是我删除了好几个之后的图&lt;/p>
+&lt;p>&lt;img src="https://img.atong.run/2026/11/f95f421044ae3ccbf209a3c77a45733f.png" alt="image.png">&lt;/p>
+&lt;h2 id="05刷-x-的时候碰到了-magpie">05｜刷 X 的时候，碰到了 Magpie&lt;/h2>
+&lt;p>有天刷x，看到了一个开源的软件 magpie，magpie 的口号是让每个 Agent 都能用上每一个模型。
+&lt;img src="https://img.atong.run/2026/11/c9a5805821d9a6fba4b655b69e2828d6.png" alt="image.png">&lt;/p>
+&lt;p>供应商只需添加一次，DeepSeek、Kimi、GLM、Qwen、OpenRouter、Ollama，或者付费的 Claude 和 ChatGPT 订阅&lt;/p>
+&lt;p>然后在 Codex、Claude Code、Gemini CLI 或任何 Agent 里一键选用。&lt;/p>
+&lt;p>&lt;img src="https://img.atong.run/2026/11/646beb5518c7a2fc7435fe7bdb68fb2b.png" alt="image.png">&lt;/p>
+&lt;h2 id="06让我下决心装它的是远程功能">06｜让我下决心装它的，是远程功能&lt;/h2>
+&lt;p>其实这些特点已经很戳我了，并且 magpie的 ui 我也很喜欢，不过真让我想下载使用的是magpie的 remote magpie功能（就像是AI中转站）&lt;/p></description></item><item><title>UU 远程要出会员了，我折腾了个开源平替，没想到真挺好用</title><link>https://atong.run/posts/rustdesk-relay/</link><pubDate>Sun, 22 Nov 2026 09:37:07 +0000</pubDate><guid>https://atong.run/posts/rustdesk-relay/</guid><description>&lt;h2 id="01uu-远程要出会员了免费版还够用吗">01｜UU 远程要出会员了，免费版还够用吗？&lt;/h2>
 &lt;p>昨天打开网易UU远程，直接一个公告消息弹出来，说要出会员，UU还是准备收费啦，12 月 1 日起上线， VIP 和 SVIP&lt;/p>
 &lt;p>&lt;img src="https://img.atong.run/2026/11/645bcc573e4a70b2eeb4799259a25eb4.png" alt="image.png">&lt;/p>
 &lt;p>距官方说基础远控继续免费，不限次、不限时、不排队、无广告，免费版最高留在 1080P、30 帧（这个30帧还是很难受的，而且就算自己局域网连接也有这个限制）&lt;/p>
