@@ -5,7 +5,7 @@
 &lt;p>我自认是个不太舍得花钱的人，但在 AI 这件事上，钱是真的没少花。各种订阅、Token，算下来都挺肉疼。&lt;/p>
 &lt;h2 id="02烧了这么多-token就换来-17-个用户">02｜烧了这么多 token，就换来 17 个用户&lt;/h2>
 &lt;p>但是，但是，花钱不一定有用，比如啊，我 vibe一个摩托车保养改装的小程序： &lt;strong>摩托有数&lt;/strong> ，花了我老多TOKEN，但是从上线到现在只有17个用户 ，根本没人用，真的哭了😭&lt;/p>
-&lt;p>&lt;img src="https://img.atong.run/2026/11/8195bf1c7ee2175fa81352e5c231f737.png" alt="image.png">&lt;/p>
+&lt;p>&lt;picture>&lt;source type="image/webp" srcset="https://atong.run/8195bf1c7ee2175fa81352e5c231f737_17624756879189396577_hu_983f29c393381571.webp 720w, https://atong.run/8195bf1c7ee2175fa81352e5c231f737_17624756879189396577_hu_8e83fd4de8905300.webp 1320w" sizes="(max-width: 760px) calc(100vw - 40px), 720px">&lt;img src="https://img.atong.run/2026/11/8195bf1c7ee2175fa81352e5c231f737.png" alt="image.png" width="1320" height="2868" decoding="async">&lt;/picture>&lt;/p>
 &lt;h2 id="03gpt-退了deepseek平替">03｜GPT 退了，DeepSeek平替&lt;/h2>
 &lt;p>痛定思痛，花了好多钱，出了好多力气，用着最好的模型（之前开5x 用Astra蹬）没出什么成绩，在这个万事讲究KPI的年代，那就得财源广进了&lt;/p>
 &lt;p>我狠心退订了GPT的订阅，只白嫖免费模型和使用各种渠道的deepseek v4.1 flash模型&lt;/p>
@@ -14,62 +14,38 @@
 &lt;h2 id="04token-够了配置乱成一锅粥">04｜token 够了，配置乱成一锅粥&lt;/h2>
 &lt;p>这里就出现了一个新问题，我有3台电脑，一台vps，每个电脑上都有好几个agent 工具需要接入各种模型，这就很烦，很乱&lt;/p>
 &lt;p>并且每个agent工具都可能要接入好几个不用的provider，下边的deepseek还是我删除了好几个之后的图&lt;/p>
-&lt;p>&lt;img src="https://img.atong.run/2026/11/f95f421044ae3ccbf209a3c77a45733f.png" alt="image.png">&lt;/p>
+&lt;p>&lt;picture>&lt;source type="image/webp" srcset="https://atong.run/f95f421044ae3ccbf209a3c77a45733f_10806880169743070576_hu_38b20635c7cc9be4.webp 720w, https://atong.run/f95f421044ae3ccbf209a3c77a45733f_10806880169743070576_hu_a8d124f1fbd8a579.webp 1440w" sizes="(max-width: 760px) calc(100vw - 40px), 720px">&lt;img src="https://img.atong.run/2026/11/f95f421044ae3ccbf209a3c77a45733f.png" alt="image.png" width="2507" height="1405" loading="lazy" decoding="async">&lt;/picture>&lt;/p>
 &lt;h2 id="05刷-x-的时候碰到了-magpie">05｜刷 X 的时候，碰到了 Magpie&lt;/h2>
 &lt;p>有天刷x，看到了一个开源的软件 magpie，magpie 的口号是让每个 Agent 都能用上每一个模型。
-&lt;img src="https://img.atong.run/2026/11/c9a5805821d9a6fba4b655b69e2828d6.png" alt="image.png">&lt;/p>
-&lt;p>供应商只需添加一次，DeepSeek、Kimi、GLM、Qwen、OpenRouter、Ollama，或者付费的 Claude 和 ChatGPT 订阅&lt;/p>
-&lt;p>然后在 Codex、Claude Code、Gemini CLI 或任何 Agent 里一键选用。&lt;/p>
-&lt;p>&lt;img src="https://img.atong.run/2026/11/646beb5518c7a2fc7435fe7bdb68fb2b.png" alt="image.png">&lt;/p>
-&lt;h2 id="06让我下决心装它的是远程功能">06｜让我下决心装它的，是远程功能&lt;/h2>
-&lt;p>其实这些特点已经很戳我了，并且 magpie的 ui 我也很喜欢，不过真让我想下载使用的是magpie的 remote magpie功能（就像是AI中转站）&lt;/p></description></item><item><title>UU 远程要出会员了，我折腾了个开源平替，没想到真挺好用</title><link>https://atong.run/posts/rustdesk-relay/</link><pubDate>Sun, 22 Nov 2026 09:37:07 +0000</pubDate><guid>https://atong.run/posts/rustdesk-relay/</guid><description>&lt;h2 id="01uu-远程要出会员了免费版还够用吗">01｜UU 远程要出会员了，免费版还够用吗？&lt;/h2>
+&lt;picture>&lt;source type="image/webp" srcset="https://atong.run/c9a5805821d9a6fba4b655b69e2828d6_4307126654047966352_hu_18d84bae219fda48.webp 720w, https://atong.run/c9a5805821d9a6fba4b655b69e2828d6_4307126654047966352_hu_f5cdf44e159cf491.webp 1440w" sizes="(max-width: 760px) calc(100vw - 40px), 720px">&lt;img src="https://img.atong.run/2026/11/c9a5805821d9a6fba4b655b69e2828d6.png" alt="image.png" width="1684" height="595" loading="lazy" decoding="async">&lt;/picture>&lt;/p></description></item><item><title>UU 远程要出会员了，我折腾了个开源平替，没想到真挺好用</title><link>https://atong.run/posts/rustdesk-relay/</link><pubDate>Sun, 22 Nov 2026 09:37:07 +0000</pubDate><guid>https://atong.run/posts/rustdesk-relay/</guid><description>&lt;h2 id="01uu-远程要出会员了免费版还够用吗">01｜UU 远程要出会员了，免费版还够用吗？&lt;/h2>
 &lt;p>昨天打开网易UU远程，直接一个公告消息弹出来，说要出会员，UU还是准备收费啦，12 月 1 日起上线， VIP 和 SVIP&lt;/p>
-&lt;p>&lt;img src="https://img.atong.run/2026/11/645bcc573e4a70b2eeb4799259a25eb4.png" alt="image.png">&lt;/p>
+&lt;p>&lt;picture>&lt;source type="image/webp" srcset="https://atong.run/645bcc573e4a70b2eeb4799259a25eb4_13506622604774362382_hu_ef9ba4dc9c605408.webp 720w, https://atong.run/645bcc573e4a70b2eeb4799259a25eb4_13506622604774362382_hu_714a8f44689053c.webp 1440w" sizes="(max-width: 760px) calc(100vw - 40px), 720px">&lt;img src="https://img.atong.run/2026/11/645bcc573e4a70b2eeb4799259a25eb4.png" alt="image.png" width="2782" height="1257" decoding="async">&lt;/picture>&lt;/p>
 &lt;p>距官方说基础远控继续免费，不限次、不限时、不排队、无广告，免费版最高留在 1080P、30 帧（这个30帧还是很难受的，而且就算自己局域网连接也有这个限制）&lt;/p>
-&lt;p>&lt;img src="https://img.atong.run/2026/11/df5e3fc2837f66a6e36bee266f6b026f.png" alt="image.png">&lt;/p>
+&lt;p>&lt;picture>&lt;source type="image/webp" srcset="https://atong.run/df5e3fc2837f66a6e36bee266f6b026f_15091303539776393200_hu_bd20b50114f47db1.webp 720w, https://atong.run/df5e3fc2837f66a6e36bee266f6b026f_15091303539776393200_hu_b3459c751920f669.webp 1360w" sizes="(max-width: 760px) calc(100vw - 40px), 720px">&lt;img src="https://img.atong.run/2026/11/df5e3fc2837f66a6e36bee266f6b026f.png" alt="image.png" width="1360" height="1492" loading="lazy" decoding="async">&lt;/picture>&lt;/p>
 &lt;p>VIP 年卡 238 元，连续包月 24 元；SVIP 年卡 758 元，主要是多了全球远控节点。12 月 1 日前注册的老用户，年卡还能五折，VIP 大概 119 元一年，UU免费无广告了这么久，我看着整体收费也还合理～&lt;/p>
 &lt;h2 id="02收费能理解但我更想找个开源方案">02｜收费能理解，但我更想找个开源方案&lt;/h2>
 &lt;p>只是偶尔连回家传个文件、帮家里人点两下，免费版其实还够用。&lt;/p>
 &lt;p>但是我个人还是更倾向于开源免费方案的，不大想把体验绑在会员上，我很讨厌一些年费会员的形式，之前在ai订阅上被坑过（搞降智，降低额度）&lt;/p>
 &lt;h2 id="03找到了-rustdesk我的几台电脑都能用">03｜找到了 RustDesk，我的几台电脑都能用&lt;/h2>
 &lt;p>我是找的 RustDesk当平替，这个是开源的远程桌面，我比较看好的是它有多个客户端&lt;/p>
-&lt;p>&lt;img src="https://img.atong.run/2026/11/fc5c6885efb64c66d901e6f9ab679be0.png" alt="image.png">&lt;/p>
+&lt;p>&lt;picture>&lt;source type="image/webp" srcset="https://atong.run/fc5c6885efb64c66d901e6f9ab679be0_2191859019072722112_hu_40d2b607b59ae762.webp 720w, https://atong.run/fc5c6885efb64c66d901e6f9ab679be0_2191859019072722112_hu_36cb6dc0c4b84323.webp 1440w" sizes="(max-width: 760px) calc(100vw - 40px), 720px">&lt;img src="https://img.atong.run/2026/11/fc5c6885efb64c66d901e6f9ab679be0.png" alt="image.png" width="2541" height="1470" loading="lazy" decoding="async">&lt;/picture>&lt;/p>
 &lt;p>Windows、Mac、Linux、苹果安卓都能装，正好我有一个win笔记本一个mac一个linux的台式机，两个手机，一个苹果一个安卓～&lt;/p>
 &lt;p>客户端不收费，开源版服务端自己搭也不收费。我正好有腾讯云的轻量服务器，就拿它当了中继节点。搭完之后效果出乎意料的好，Mac、Windows、Linux 之间都能正常远控，日常用起来很稳。&lt;/p>
-&lt;p>&lt;img src="https://img.atong.run/2026/11/440096fe65edc44ec3c66cfdfc2b2d87.png" alt="image.png">&lt;/p>
-&lt;h2 id="04远控为什么会卡先说说打洞和中继">04｜远控为什么会卡？先说说打洞和中继&lt;/h2>
-&lt;p>远控软件最难的事情是两台设置怎么稳定的连接，如果两台设备的两头都在家宽、公司网或者手机热点后面时，设备通常没有独立的公网 IP，其实稳定连接非常的费劲的，要先「打洞」，试着直接连到对方。&lt;/p>
-&lt;p>同一局域网、网络条件好的时候，这条直连路很通畅，延迟也低。但跨省、两端都是热点、或者某一头在对称 NAT、运营商大内网后面时，打洞就很容易失败。&lt;/p>
-&lt;p>失败以后，画面和键鼠都得绕路，那就别想稳定使用了，走一台中转服务器，两端都连到中转，才能继续会话。&lt;/p>
-&lt;p>免费远控看起来不花钱，成本其实就堆在这里。招呼两台机器互相找到对方，开销不大；真费钱的，是打洞失败之后，全国、甚至全球的用户都把视频流打到官方中继上。&lt;/p>
-&lt;p>人一多，带宽就是硬成本。所以很多产品会把更高分辨率、更高帧率、更高码率放进会员，全球节点再单独做成更高一档。UU 的 VIP 和 SVIP，很大一块买的就是这条路和路上的画质余量。&lt;/p>
-&lt;h2 id="05正好有台腾讯云拿来给-rustdesk-做中继">05｜正好有台腾讯云，拿来给 RustDesk 做中继&lt;/h2>
-&lt;p>自己搭中继，就是把最贵的那个线路成本，换成一台自己的小服务器。有了一个小vps做中继，两端都连到你的节点上，国内跨省、出差在外，都能稳定转起来，全国用起来就非常流畅&lt;/p>
-&lt;p>我的方案就是下图所示：&lt;/p>
-&lt;p>&lt;img src="https://img.atong.run/2026/11/b55faa2091b5cf390004a91adc4d6b37.png" alt="image.png">&lt;/p>
-&lt;h2 id="06搭好之后这几个地方用着挺舒服">06｜搭好之后，这几个地方用着挺舒服&lt;/h2>
-&lt;p>我用下来，觉得自建还有这几处实在的好处：&lt;/p>
-&lt;p>软件本身不锁画质。UU 免费版从 12 月 1 日起最高是 1080P、30 帧，直连时也按这个档走；RustDesk 没有这道会员墙，网络允许的情况下，可以把画质和帧率开得更高。&lt;/p></description></item><item><title>震惊，中兴 F50 竟然能刷 Openwrt，我的随身 wifi 变成了软路由，焕发第二春！</title><link>https://atong.run/posts/zte-f50-openwrt/</link><pubDate>Sun, 01 Nov 2026 15:19:59 +0000</pubDate><guid>https://atong.run/posts/zte-f50-openwrt/</guid><description>&lt;p>好早之前搬家，因为拉宽带太贵了，想着后续搬家也不方便，就打算买个随身 WiFi。&lt;/p>
+&lt;p>&lt;picture>&lt;source type="image/webp" srcset="https://atong.run/440096fe65edc44ec3c66cfdfc2b2d87_7192909073158910766_hu_3d194f106eb7cfd6.webp 720w, https://atong.run/440096fe65edc44ec3c66cfdfc2b2d87_7192909073158910766_hu_563f8a43120335dd.webp 1440w" sizes="(max-width: 760px) calc(100vw - 40px), 720px">&lt;img src="https://img.atong.run/2026/11/440096fe65edc44ec3c66cfdfc2b2d87.png" alt="image.png" width="1530" height="1316" loading="lazy" decoding="async">&lt;/picture>&lt;/p></description></item><item><title>震惊，中兴 F50 竟然能刷 Openwrt，我的随身 wifi 变成了软路由，焕发第二春！</title><link>https://atong.run/posts/zte-f50-openwrt/</link><pubDate>Sun, 01 Nov 2026 15:19:59 +0000</pubDate><guid>https://atong.run/posts/zte-f50-openwrt/</guid><description>&lt;p>好早之前搬家，因为拉宽带太贵了，想着后续搬家也不方便，就打算买个随身 WiFi。&lt;/p>
 &lt;p>我倒是看了不少的测评，判断不出来有没有坑，小红书好多就觉得有点不靠谱，都像是广告，索性直接买了个大牌中兴。&lt;/p>
 &lt;p>贵是贵了点，但整体还是靠谱的。当时还写了篇自己的测评发到了微信公众号：&lt;a href="https://mp.weixin.qq.com/s/DQFhVQTTnXedZH0crX-uvw">中兴随身wifi使用体验 (https://mp.weixin.qq.com/s/DQFhVQTTnXedZH0crX-uvw)&lt;/a>&lt;/p>
-&lt;p>&lt;img src="https://img.atong.run/2026/10/aff016c3-8b35-446b-965f-33dda06a077b.jpg" alt="image">&lt;/p>
+&lt;p>&lt;picture>&lt;source type="image/webp" srcset="https://atong.run/aff016c3-8b35-446b-965f-33dda06a077b_2590257021156211107_hu_d1eb2be0f1a75408.webp 720w, https://atong.run/aff016c3-8b35-446b-965f-33dda06a077b_2590257021156211107_hu_95ea522f06b3f7d9.webp 1320w" sizes="(max-width: 760px) calc(100vw - 40px), 720px">&lt;img src="https://img.atong.run/2026/10/aff016c3-8b35-446b-965f-33dda06a077b.jpg" alt="image" width="1320" height="1677" decoding="async">&lt;/picture>&lt;/p>
 &lt;p>F50整体还算不错，但是 F50 有一个大缺点，就是散热太差了，必须再买个散热套件，加上散热套件之后，用起来就挺顺心了，工作温度不超过50，但这个带来了另外一个问题，就是便携性就差了不少&lt;/p>
-&lt;p>&lt;img src="https://img.atong.run/2026/10/efe54030-d8bb-490c-9276-85b6e0eeef15.png" alt="image">&lt;/p>
+&lt;p>&lt;picture>&lt;source type="image/webp" srcset="https://atong.run/efe54030-d8bb-490c-9276-85b6e0eeef15_10160712384761682335_hu_5ce8c5249c6c20e2.webp 720w, https://atong.run/efe54030-d8bb-490c-9276-85b6e0eeef15_10160712384761682335_hu_4bf6ae9e53bf032.webp 1440w" sizes="(max-width: 760px) calc(100vw - 40px), 720px">&lt;img src="https://img.atong.run/2026/10/efe54030-d8bb-490c-9276-85b6e0eeef15.png" alt="image" width="2393" height="287" loading="lazy" decoding="async">&lt;/picture>&lt;/p>
 &lt;p>其实在我我买的时候，F50还有一个隐藏的“缺点”，就是他的系统还是比较封闭的，不能刷别的系统，虽然日常使用没有什么大影响，但是对想折腾刷个OpenWrt的用户来说，还是少了些乐趣，毕竟还是连个wifi 就能畅游世界的感觉还是比较爽的&lt;/p>
 &lt;p>但是，但是，没想到一年多后的今天，我刷到一个帖子，有大神做出了整套的刷机工具，然后开源到了 github&lt;/p>
-&lt;p>&lt;img src="https://img.atong.run/2026/10/8e49900b-feab-456b-8541-bedbac3429f4.png" alt="image">&lt;/p>
+&lt;p>&lt;picture>&lt;source type="image/webp" srcset="https://atong.run/8e49900b-feab-456b-8541-bedbac3429f4_12059994178516399160_hu_6466a3d23b573277.webp 720w, https://atong.run/8e49900b-feab-456b-8541-bedbac3429f4_12059994178516399160_hu_4f49ef29d5ae9da5.webp 1440w" sizes="(max-width: 760px) calc(100vw - 40px), 720px">&lt;img src="https://img.atong.run/2026/10/8e49900b-feab-456b-8541-bedbac3429f4.png" alt="image" width="1837" height="1403" loading="lazy" decoding="async">&lt;/picture>&lt;/p>
 &lt;p>我的这个中兴 F50，是256GB 存储版。平时插着 SIM 卡当随身 Wi-Fi，用起来没什么问题。看到有人把 F50 装成 OpenWrt，还保留 Android 双系统，我就心里痒痒的，想着直接让codex给我也刷一个得了，没想到实际操作起来到处是坑&lt;/p>
 &lt;blockquote>
 &lt;p>想入手同款的话，这是我放在自己小站上的京东链接：&lt;a href="https://aibuy.bid/go/jd-f50">中兴 F50（京东）&lt;/a>。F50 有好几个容量版本，下单前看清楚，想刷机的话不同容量的分区情况不一样，后面会说到。&lt;/p>&lt;/blockquote>
 &lt;p>Codex 看文档、查设备、跑命令、翻日志，我打辅助，拔插设备、拿手机测网。10 月 7 日开始弄，一直拖到 10 月 10 日才算能正常上网。&lt;/p>
 &lt;h2 id="256gb-的机器愣是没地方装-openwrt">256GB 的机器，愣是没地方装 OpenWrt&lt;/h2>
-&lt;p>我是直接复制了一段网上现成的提示词给 Codex，我也没细看，里面其实写了一句&amp;quot;已插入一张可以清空的 SD 卡&amp;quot;&lt;/p>
-&lt;p>但我的F50没有 SD 卡，聊到装在哪的时候才反应过来这句不对。&lt;/p>
-&lt;p>而且更吓人的是，F50 在 Windows 里挂了个 228GB 左右的共享盘，Codex 差一点要把它整个备份一遍，还好我机智，多问了一句&lt;/p>
-&lt;p>最后让codex 直接装进去得了，我的F50是存储版本，256GB 呢，里面也没存啥东西。&lt;/p>
-&lt;p>&lt;img src="https://img.atong.run/2026/10/8aab8f17-adea-4fd5-8550-d84197b7b8b2.png" alt="image">&lt;/p>
-&lt;p>安装开始时一查分区表，差点又搞错，项目作者常用的参考机是 64GB 的 F50，那台在 Android 分区后面本来就留着一块空地，Linux 直接放进去。&lt;/p>
-&lt;p>但是我的这台是 256GB 的，Android 的数据分区一路占到快到磁盘末尾，Windows 的共享盘就是从这块空间里共享出来的，Codex一直给我搞不定了就&lt;/p></description></item><item><title>无语的mcal驱动，spi模式反着写</title><link>https://atong.run/posts/mcal-spi-mode-reversed/</link><pubDate>Sun, 30 Aug 2026 16:08:09 +0000</pubDate><guid>https://atong.run/posts/mcal-spi-mode-reversed/</guid><description>&lt;p>上周调试看门狗好不好使，结果卡在了第一步，spi不通。打了下断点，发现 spi 读取pmic 芯片的device id 有问题，上层的接收buf&lt;/p>
+&lt;p>我是直接复制了一段网上现成的提示词给 Codex，我也没细看，里面其实写了一句&amp;quot;已插入一张可以清空的 SD 卡&amp;quot;&lt;/p></description></item><item><title>无语的mcal驱动，spi模式反着写</title><link>https://atong.run/posts/mcal-spi-mode-reversed/</link><pubDate>Sun, 30 Aug 2026 16:08:09 +0000</pubDate><guid>https://atong.run/posts/mcal-spi-mode-reversed/</guid><description>&lt;p>上周调试看门狗好不好使，结果卡在了第一步，spi不通。打了下断点，发现 spi 读取pmic 芯片的device id 有问题，上层的接收buf&lt;/p>
 &lt;pre tabindex="0">&lt;code>RX 前两个字节正常
 第三个字节固定是 0x00
 &lt;/code>&lt;/pre>&lt;p>我没调试过PMIC芯片，这个手写模块上个版本已经测过是没问题，spi也确定是没问题，最痛苦的地方是我不会用示波器，板子也很糙，无从下手
@@ -96,22 +72,15 @@
 &lt;p>突然意识到，我为什么这么喜欢折腾一些奇奇怪怪的东西。一部分是为了消磨时间，一部分确实是爱好。还有一部分，可能自己的主线任务做得不算好，所以潜意识里会觉得，做点别人没做过的支线，好像就能让自己有一点&amp;quot;我还是比别人强&amp;quot;的感觉。&lt;/p>
 &lt;p>这是有点自我欺骗式的自我安慰。不过也行吧，阿 Q 精神也是赢了～能意识到自己的缺点也不容易，只能说之后尽量调整吧。反正我还是不想做一个特别努力奋斗的人，可能更想做个好好生活的人。&lt;/p>
 &lt;p>下午去看了没那么想看的奥德赛（奔着诺兰和 IMAX 去的），周三的时候，凭借着我的手速抢到了影博 IMAX GT 厅的票：&lt;/p>
-&lt;p>&lt;img src="https://img.atong.run/2026/08/2d3488857bb254ca067e53711c370283.jpg" alt="5e4bf744b00709ca44355075255d8cff.jpg">&lt;/p>
+&lt;p>&lt;picture>&lt;source type="image/webp" srcset="https://atong.run/2d3488857bb254ca067e53711c370283_8344104072311263354_hu_cbc6f118ff1c6ccb.webp 720w, https://atong.run/2d3488857bb254ca067e53711c370283_8344104072311263354_hu_6506108f41d0b7ed.webp 1440w" sizes="(max-width: 760px) calc(100vw - 40px), 720px">&lt;img src="https://img.atong.run/2026/08/2d3488857bb254ca067e53711c370283.jpg" alt="5e4bf744b00709ca44355075255d8cff.jpg" width="1706" height="1279" decoding="async">&lt;/picture>&lt;/p>
 &lt;p>全片差不多三小时，影博 GT 厅的大屏完全铺满，IMAX 70ms 胶片摄影机，画幅 1.43:1 确实观感不错，但是剧情我爱不起来，我全程没走神的看完了算是对得起我 140 多的票价了（还有来回打车的钱没算）。&lt;/p>
-&lt;p>&lt;img src="https://img.atong.run/2026/08/bc50557a7ce449b5daa01fc317e474ab.jpg" alt="fd0dd49c99f2cb44678fd5d97fee9969.jpg">&lt;/p>
+&lt;p>&lt;picture>&lt;source type="image/webp" srcset="https://atong.run/bc50557a7ce449b5daa01fc317e474ab_6922413298518182291_hu_b9d247b2b343806b.webp 720w, https://atong.run/bc50557a7ce449b5daa01fc317e474ab_6922413298518182291_hu_7df4737715570cd7.webp 1279w" sizes="(max-width: 760px) calc(100vw - 40px), 720px">&lt;img src="https://img.atong.run/2026/08/bc50557a7ce449b5daa01fc317e474ab.jpg" alt="fd0dd49c99f2cb44678fd5d97fee9969.jpg" width="1279" height="1706" loading="lazy" decoding="async">&lt;/picture>&lt;/p>
 &lt;p>看完后总觉得自己应该吃顿好的，但当时又特别纠结。在影博门口坐了一大会，想着要不要去公司旁边吃，顺便逛下商场、再加会班；或者干脆回家，在家旁边的商场吃。&lt;/p>
 &lt;p>犹豫半天，最后还是回家吃了费大厨。点了个之前一直想吃的剁椒鱼头，结果吃完就后悔了，不大符合我的胃口。&lt;/p>
 &lt;p>真是不大美好的一天。&lt;/p>
-&lt;p>&lt;img src="https://img.atong.run/2026/08/e714613153a77e319b76c316d518a554.jpg" alt="e66f9a7676ff41462b0639a0bcb682de.jpg">&lt;/p>
-&lt;p>晚上依然没有去健身，可能皮质醇就没分泌，11 点多点又睡了，早上 8 点多睡醒了，依然冲杯咖啡，打开电脑看了下额度没重置。&lt;/p>
-&lt;p>收拾了收拾，去健身房练肩膀，练了一个小时，感觉好爽，整体也很在状态，和工作日晚上去一点也不一样，泵感十足，之前一直没发现早起的优点，以后周末去健身的话，还得要早上去。&lt;/p>
-&lt;p>我都在想以后要不要更早睡会，早上 7 点起床去健身，不知道能不能养成这个习惯。&lt;/p>
-&lt;p>健完身，干完饭，外面已经不咋下雨了。天气预报还是雷阵雨，我又开始纠结要不要去给摩托做保养。身体其实有点累，不太愿意动。但转念一想，自己搁家也没啥事干，想 vibe 下也没额度。算了，一咬牙收拾收拾，直接去了售后。&lt;/p>
-&lt;p>&lt;img src="https://img.atong.run/2026/08/b2eddddbfb346e625ace765aa2e33ebe.jpg" alt="c767e495d6b697d114bcbcca789c8742.jpg">&lt;/p>
-&lt;p>换完机油机滤和链条花了差不多 600 大洋，链条自己买的差不多 700，这一下 1300 没了，齿比 14-43 骑着好像是顺了点，但也没多大区别～&lt;/p>
-&lt;p>这个周末其实也没干什么特别有意义的事。vibe 了一上午，看了场没那么喜欢的电影，吃了顿不太满意的饭，健了次身，又花了 1300 块给摩托做保养。&lt;/p>
-&lt;p>但好像也挺满的。&lt;/p></description></item><item><title>终于有了自己稳定的科学上网环境：edge-infra</title><link>https://atong.run/posts/edge-infra-stable-proxy/</link><pubDate>Sun, 23 Aug 2026 00:00:00 +0800</pubDate><guid>https://atong.run/posts/edge-infra-stable-proxy/</guid><description>&lt;p>成功！用自己购买的 VPS 部署了专属于自己的节点，独享！算是终于有了一个稳定的网络环境，Codex 稳稳的。&lt;/p>
-&lt;p>&lt;img src="https://img.atong.run/2026/08/5302233d7acf105fd99c663ac1cd8df6.png" alt="Screenshot 2026-08-23 at 02-26-23.png">&lt;/p>
+&lt;p>&lt;picture>&lt;source type="image/webp" srcset="https://atong.run/e714613153a77e319b76c316d518a554_12188124969953536716_hu_ecaaccbdcf528e68.webp 720w, https://atong.run/e714613153a77e319b76c316d518a554_12188124969953536716_hu_a3c03b503253c216.webp 1440w" sizes="(max-width: 760px) calc(100vw - 40px), 720px">&lt;img src="https://img.atong.run/2026/08/e714613153a77e319b76c316d518a554.jpg" alt="e66f9a7676ff41462b0639a0bcb682de.jpg" width="1706" height="1279" loading="lazy" decoding="async">&lt;/picture>&lt;/p>
+&lt;p>晚上依然没有去健身，可能皮质醇就没分泌，11 点多点又睡了，早上 8 点多睡醒了，依然冲杯咖啡，打开电脑看了下额度没重置。&lt;/p></description></item><item><title>终于有了自己稳定的科学上网环境：edge-infra</title><link>https://atong.run/posts/edge-infra-stable-proxy/</link><pubDate>Sun, 23 Aug 2026 00:00:00 +0800</pubDate><guid>https://atong.run/posts/edge-infra-stable-proxy/</guid><description>&lt;p>成功！用自己购买的 VPS 部署了专属于自己的节点，独享！算是终于有了一个稳定的网络环境，Codex 稳稳的。&lt;/p>
+&lt;p>&lt;picture>&lt;source type="image/webp" srcset="https://atong.run/5302233d7acf105fd99c663ac1cd8df6_18018391748338847037_hu_26e50188d48c7c4b.webp 720w, https://atong.run/5302233d7acf105fd99c663ac1cd8df6_18018391748338847037_hu_a920474a2755fd6d.webp 1440w" sizes="(max-width: 760px) calc(100vw - 40px), 720px">&lt;img src="https://img.atong.run/2026/08/5302233d7acf105fd99c663ac1cd8df6.png" alt="Screenshot 2026-08-23 at 02-26-23.png" width="1880" height="1400" decoding="async">&lt;/picture>&lt;/p>
 &lt;p>整体方案是 Codex 帮我做的，架构如下，Reality 作为主节点，深度用了一个月了很稳定：&lt;/p>
 &lt;pre tabindex="0">&lt;code>Mihomo 主链路 fallback
  1. DediOne-Reality VLESS + Reality + Vision TCP 9443
@@ -127,7 +96,7 @@ ACME challenge nginx TCP 80
 &lt;p>从小到大用了 10 几年windows电脑，以前也觉的买 mac 的人是脑子有泡～&lt;/p>
 &lt;p>现在可能是年纪大了，对游戏什么的也不感兴趣了，上学的时候买的笔记本电脑已经有点卡了，并且电池也不好使了只能一直插着电用&lt;/p>
 &lt;p>本来想组台式机，内存显卡都涨价，这价格相比几年前就太离谱了，现在组就太不合适了&lt;/p>
-&lt;p>&lt;img src="https://raw.githubusercontent.com/atongrun/ImageHost/main/20260428225008725.png" alt="image.png">&lt;/p>
+&lt;p>&lt;picture>&lt;source type="image/webp" srcset="https://atong.run/20260428225008725_647978281624945834_hu_e3eb5b9668f9b73b.webp 720w, https://atong.run/20260428225008725_647978281624945834_hu_1ccefcf9eba93f6c.webp 1402w" sizes="(max-width: 760px) calc(100vw - 40px), 720px">&lt;img src="https://raw.githubusercontent.com/atongrun/ImageHost/main/20260428225008725.png" alt="image.png" width="1402" height="1122" decoding="async">&lt;/picture>&lt;/p>
 &lt;p>我也越来越想移动办公，可以随时打开干活，或者玩，在床上也行，在沙发也行，出门随便找个咖啡店也没问题，我目前的win本已经完全满足不了这个需求了，只能插电使用&lt;/p>
 &lt;p>我就开始关注起了mac，一直看着评测说mac的两个大优点，一个是超长的续航，另一个就是离电性能强&lt;/p>
 &lt;p>当然现在好像一些win本续航也比以前好多了，但是离电性能还是不如苹果，加上我已经有win本了，并且打算在以后内存显卡降价后组一台台式机&lt;/p>
@@ -137,7 +106,7 @@ ACME challenge nginx TCP 80
 &lt;p>快递员来的时候我也没录视频，也没验机，直接签收后就开始用，主打相信官方品质&lt;/p>
 &lt;p>到手后第一印象确实挺惊艳，天蓝色颜色超好看，质感很棒，颜狗真可以无脑选苹果了，但是，这个质感应该是在重量的基础上建立的，拿上手的第一感觉是有些沉重
 ps：以前一直以为mac特别轻薄，实际没有网上描述的那么夸张，并没有想象的那么轻便，这样看的话 15 寸的便携性应该较差的&lt;/p>
-&lt;p>&lt;img src="https://raw.githubusercontent.com/atongrun/ImageHost/main/20260428225159840.png" alt="">&lt;/p>
+&lt;p>&lt;picture>&lt;source type="image/webp" srcset="https://atong.run/20260428225159840_964416888210968761_hu_96ea9770c5bce7d6.webp 720w, https://atong.run/20260428225159840_964416888210968761_hu_370b192e714d6b52.webp 1402w" sizes="(max-width: 760px) calc(100vw - 40px), 720px">&lt;img src="https://raw.githubusercontent.com/atongrun/ImageHost/main/20260428225159840.png" alt="" width="1402" height="1122" loading="lazy" decoding="async">&lt;/picture>&lt;/p>
 &lt;p>除了便携和续航长，还有很多的应用是首发mac的，比如我一直想用的atlas，当然看网上说果子的terminal很好使，实际用着也不错&lt;/p>
 &lt;p>第一次上手 mac 系统有点难适应，怎么着都不是很得劲，但是也能直接用，到手先装软件，说实话我还挺喜欢 mac 的安装软件的，感觉是比 win 省心点，app store 可以直接下载，不能下载的可以去网上下载 dmg，下载完双击然后拖动到应用程序中就安装好了，也不用关心装在哪个目录下（win就经常焦虑这个事情），mac还是很像手机的操作逻辑&lt;/p>
 &lt;p>mac最夯的地方就是续航和离电性能，这个我真是能吹好久，然后系统丝滑程度还可以，比win的丝滑，但是要说有多么流畅倒是感觉不出来，当然还有操作逻辑等等，我倒是并没有觉的比win好。&lt;/p>
@@ -145,17 +114,4 @@ ps：以前一直以为mac特别轻薄，实际没有网上描述的那么夸张
 &lt;p>触控板可以单独聊聊，这段是我用mac两个月后写的，买了mac后我也没单独为它买鼠标，就一直用触控板，我也学了下mac的触控用法，什么一指、二指、三指、四指&amp;hellip;，mac的触控板好用吗？说实话只能是可以，如果是固定办公的话，还是鼠标舒服，触控板怎么着都不如鼠标，说句得罪苹果用户的话，我甚至没感觉到苹果的触控板比win11的好多少～&lt;/p>
 &lt;p>然后是键盘，键盘手感就是薄膜键盘的手感，说不上好坏也是一般，只能给个npc的评价，屏幕是60hz，实际感知还好，不像平板或者手机一眼就觉得卡顿&lt;/p>
 &lt;p>有一点，mac air的喇叭有点烂，我个人觉的不如我的ipad air，这台电脑只能带耳机听歌&lt;/p>
-&lt;p>&lt;img src="https://raw.githubusercontent.com/atongrun/ImageHost/main/20260503115847117.png" alt="image.png">&lt;/p>
-&lt;h2 id="四-软件安装生态体验">四 软件安装、生态体验&lt;/h2>
-&lt;p>我是先安装了常用软件，比如微信、密码管理软件、网易云音乐、腾讯会议&lt;/p>
-&lt;p>然后就是一些和开发、兴趣相关的软件：比如 clash 、vscode、homebrew、ghostty、obsidian、telegram、rustdesk、pearccleaner、tailscale&lt;/p>
-&lt;p>ai相关软件：
-atlas、codex
-claude code、opencode&lt;/p>
-&lt;p>第一次安装软件卡住是在 homebrew，这个很坑，官网两种安装方式，第一是直接运行提供的安装脚本，但是这个有点坑（需要科学上网 开tun）&lt;/p>
-&lt;p>&lt;img src="https://raw.githubusercontent.com/atongrun/ImageHost/main/c7259b860c09f9697755f91de98dd60b.png" alt="c7259b860c09f9697755f91de98dd60b.png|910">&lt;/p>
-&lt;p>很多东西都是mac做了适配但是win并没有，比如omx，还比如atlas，说实话我还挺喜欢oepnai做的这个ai原生浏览器atlas，比如随时侧边询问chatgpt，比如标签页自动清理分类，而且整体上还是比较简洁，用了一段时间，除了生态还不行外（很多chrome插件不好使），其他的还不错&lt;/p>
-&lt;p>mac还有一个比较夯的功能是可以随时随地很丝滑的把ipad变成扩展屏，这个挺牛的，苹果全家桶买mac肯定不亏&lt;/p>
-&lt;p>回到开发，我在我这台mac上其实并没有严格的装开发环境，可能 air 设计的初衷可能就不是用于开发的，把这个当作远程机，当作写文档的本子挺合适，开发的话我还是喜欢一个电脑+一个副屏&lt;/p>
-&lt;h2 id="五-总结-适不适合买">五 总结 适不适合买？&lt;/h2>
-&lt;p>国补+教育优惠挺合适，否则还是推荐win，没有便携需求和离电性能要求也是推荐win&lt;/p></description></item></channel></rss>
+&lt;p>&lt;picture>&lt;source type="image/webp" srcset="https://atong.run/20260503115847117_14043498004033281013_hu_3d7305c3705ae305.webp 720w, https://atong.run/20260503115847117_14043498004033281013_hu_78703f1da07d6458.webp 1440w" sizes="(max-width: 760px) calc(100vw - 40px), 720px">&lt;img src="https://raw.githubusercontent.com/atongrun/ImageHost/main/20260503115847117.png" alt="image.png" width="1536" height="1024" loading="lazy" decoding="async">&lt;/picture>&lt;/p></description></item></channel></rss>
